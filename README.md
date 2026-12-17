@@ -5,7 +5,7 @@ Network Traffic Analysis and Security Monitoring Using Wireshark
 *the project uses traffic captured from a personal device, no third-party systems were accessed or tested
 
 
-**Overview: **
+**Overview:**
 In this project network traffic is analyzed using Wireshark. The focus is on identifying used protocols, examinating connection behavior, and troubleshooting if necessary. 
 
 
