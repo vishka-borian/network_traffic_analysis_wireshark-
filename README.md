@@ -1,4 +1,4 @@
-# network_traffic_analysis_wireshark-
+# network_traffic_analysis_wireshark
 
 Network Traffic Analysis and Security Monitoring Using Wireshark
 
@@ -25,7 +25,6 @@ In this project network traffic is analyzed using Wireshark. The focus is on ide
 - DNS
 - TLS
 - QUIC
-- HTTP/3
 
 
 
