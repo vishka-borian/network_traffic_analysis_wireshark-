@@ -67,7 +67,7 @@ packet 5967 - ACK - 10.732912s
 
 4.2 Connection Response Time 
 
-The interval between the initial SYN packet and the corresponding SYN-ACK packet: 0.732704 - 10.657566 = 0.075138 seconds
+The interval between the initial SYN packet and the corresponding SYN-ACK packet: 10.732704 - 10.657566 = 0.075138 seconds
 
 The measured interval was therefore 75.138 ms.
 
