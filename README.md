@@ -6,7 +6,7 @@ Network Traffic Analysis and Security Monitoring Using Wireshark
 
 
 **Overview:**
-In this project network traffic is analyzed using Wireshark. The focus is on identifying used protocols, examinating connection behavior, and troubleshooting if necessary. 
+In this project network traffic is analyzed using Wireshark. The focus is on identifying used protocols, examining connection behavior, and troubleshooting if necessary. 
 
 
 
