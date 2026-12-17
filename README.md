@@ -9,6 +9,7 @@ Network Traffic Analysis and Security Monitoring Using Wireshark
 In this project network traffic is analyzed using Wireshark. The focus is on identifying used protocols, examinating connection behavior, and troubleshooting if necessary. 
 
 
+
 **Objectives:**
 - analyze DNS queries and responses
 - examine TCP connection (establishment and termination)
@@ -17,13 +18,15 @@ In this project network traffic is analyzed using Wireshark. The focus is on ide
 - examine TCP retransmissions, duplicate acknowledgements, and out-of-order segments
 
 
-**Tools: **
+
+**Tools:**
 - Wireshark
 - TCP/IP
 - DNS
 - TLS
 - QUIC
 - HTTP/3
+
 
 
 **Key Findings:**
